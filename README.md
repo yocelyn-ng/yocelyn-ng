@@ -1,16 +1,19 @@
-## Hi there 👋
+Actualmente estoy desarrollando mis competencias en análisis de datos y Business Intelligence.
 
-<!--
-**yocelyn-ng/yocelyn-ng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Herramientas y tecnologías:
 
-Here are some ideas to get you started:
+Power BI
+SQL
+Python
+Pandas
+NumPy
+Excel
+Git y GitHub
+Jupyter Notebook
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estoy trabajando en proyectos relacionados con análisis de datos, construcción de dashboards, modelamiento de bases de datos y visualización de información.
+
+Mis intereses
+
+Me interesa especialmente el análisis de datos aplicado a problemas reales, la visualización de información y el uso de herramientas tecnológicas para generar conocimiento útil.
+
